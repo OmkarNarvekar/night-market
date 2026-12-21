@@ -59,13 +59,16 @@ export function endScreen(c: Content, r: RunResult, newBest: boolean, prevBest: 
     const text = `Night Market · Grimm City\n${r.mode === 'daily' ? 'Daily run · ' : ''}Grade ${r.grade.grade} (${r.grade.title}) · ${money(r.netWorth)}\nBest flip ${moneyShort(r.stats.bestFlip)} · ${r.stats.bestStreak}x streak`;
     const btn = e.currentTarget as HTMLButtonElement;
     try {
-      if (navigator.share) await navigator.share({ text });
-      else {
+      if (!navigator.share) throw new Error('no share');
+      await navigator.share({ text });
+    } catch (err) {
+      if ((err as Error)?.name === 'AbortError') return; // the player closed the share sheet
+      try {
         await navigator.clipboard.writeText(text);
         btn.textContent = 'Copied';
+      } catch {
+        btn.textContent = 'Unavailable';
       }
-    } catch {
-      /* cancelled */
     }
   });
   return root;
