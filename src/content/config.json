@@ -2,7 +2,7 @@
   "days": 30,
   "startCash": 2000,
   "startDebt": 5500,
-  "debtRate": 0.10,
+  "debtRate": 0.1,
   "bankRate": 0.01,
   "capacity": 100,
   "startDistrict": "oldquarter",
@@ -11,13 +11,50 @@
   "newsDuration": 2,
   "streakBonusPerStep": 0.05,
   "streakBonusCap": 0.25,
-  "milestones": [10000, 25000, 50000, 100000, 250000, 500000, 1000000, 2500000, 5000000, 10000000],
+  "milestones": [
+    10000,
+    25000,
+    50000,
+    100000,
+    250000,
+    500000,
+    1000000,
+    2500000,
+    5000000,
+    10000000,
+    25000000,
+    50000000
+  ],
   "grades": [
-    { "grade": "S", "min": 5000000, "title": "Kingpin" },
-    { "grade": "A", "min": 1000000, "title": "Boss" },
-    { "grade": "B", "min": 250000,  "title": "Operator" },
-    { "grade": "C", "min": 50000,   "title": "Hustler" },
-    { "grade": "D", "min": 0,       "title": "Corner kid" },
-    { "grade": "F", "min": -1e15,   "title": "In the hole" }
+    {
+      "grade": "S",
+      "min": 25000000,
+      "title": "Kingpin"
+    },
+    {
+      "grade": "A",
+      "min": 5000000,
+      "title": "Boss"
+    },
+    {
+      "grade": "B",
+      "min": 1000000,
+      "title": "Operator"
+    },
+    {
+      "grade": "C",
+      "min": 250000,
+      "title": "Hustler"
+    },
+    {
+      "grade": "D",
+      "min": 0,
+      "title": "Corner kid"
+    },
+    {
+      "grade": "F",
+      "min": -1000000000000000.0,
+      "title": "In the hole"
+    }
   ]
 }
