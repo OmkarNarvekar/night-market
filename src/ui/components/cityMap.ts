@@ -56,11 +56,11 @@ export function cityMapSvg(state: RunState, content: Content, selected: string |
         <rect x="2" y="2" width="14" height="14" rx="2"/>
       </pattern>
     </defs>
-    <rect class="map-ground" width="360" height="500"/>
-    <rect class="map-blocks" width="360" height="500" fill="url(#blocks)"/>
-    <path class="map-sea" d="M0 410 C 40 400, 80 440, 110 470 L 110 500 L 0 500 Z"/>
-    <path class="map-river" d="M372 40 C 300 90, 230 70, 200 120 S 150 210, 120 250 S 60 330, 40 420"/>
-    <path class="map-river-glint" d="M372 40 C 300 90, 230 70, 200 120 S 150 210, 120 250 S 60 330, 40 420"/>
+    <rect class="map-ground" x="-600" y="-400" width="1560" height="1300"/>
+    <rect class="map-blocks" x="-600" y="-400" width="1560" height="1300" fill="url(#blocks)"/>
+    <path class="map-sea" d="M-600 410 L 0 410 C 40 400, 80 440, 110 470 L 130 900 L -600 900 Z"/>
+    <path class="map-river" d="M900 -120 C 560 -60, 420 20, 372 40 C 300 90, 230 70, 200 120 S 150 210, 120 250 S 60 330, 40 420"/>
+    <path class="map-river-glint" d="M900 -120 C 560 -60, 420 20, 372 40 C 300 90, 230 70, 200 120 S 150 210, 120 250 S 60 330, 40 420"/>
     <g class="map-streets">${streetLines}</g>
     ${nodes}
   </svg>`;

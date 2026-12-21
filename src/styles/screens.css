@@ -238,7 +238,7 @@
   font-family: var(--font-display);
   font-weight: 700;
   text-transform: uppercase;
-  font-size: clamp(44px, 13vw, 60px);
+  font-size: clamp(42px, 12.5vw, 60px);
   line-height: 0.9;
   color: var(--accent);
   letter-spacing: 0.01em;
@@ -545,6 +545,7 @@
     min-width: 0;
   }
   .side-map {
+    background: #0c121d;
     flex: 1;
     min-height: 0;
     border-radius: var(--r-lg);
@@ -570,6 +571,7 @@
    ========================================================= */
 .city-map {
   display: block;
+  overflow: visible;
   width: 100%;
   height: auto;
 }
@@ -908,6 +910,7 @@
 }
 
 .map-frame {
+  background: #0c121d;
   border-radius: var(--r-md);
   overflow: hidden;
   box-shadow: 0 0 0 1px var(--line) inset;
@@ -1182,8 +1185,8 @@
 .floater-gold { color: var(--gold); font-size: 24px; }
 @keyframes floatUp {
   0% { opacity: 0; transform: translate(-50%, 0) scale(0.8); }
-  15% { opacity: 1; transform: translate(-50%, 18px) scale(1.08); }
-  100% { opacity: 0; transform: translate(-50%, 54px) scale(1); }
+  15% { opacity: 1; transform: translate(-50%, -120%) scale(1.08); }
+  100% { opacity: 0; transform: translate(-50%, -260%) scale(1); }
 }
 .burst {
   position: absolute;
