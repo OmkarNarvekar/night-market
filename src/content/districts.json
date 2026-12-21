@@ -1,0 +1,8 @@
+[
+  { "id": "oldquarter", "name": "Old Quarter", "tagline": "Pawnshops, cobblestones, and a bank that asks no questions.", "color": "#E3B04B", "x": 168, "y": 246, "services": ["bank", "shark"], "priceMods": {} },
+  { "id": "docks",      "name": "Docks",       "tagline": "Containers in, cash out.",                 "color": "#4FA3C7", "x": 62,  "y": 352, "services": [], "priceMods": { "heroin": 0.86, "cocaine": 0.88 } },
+  { "id": "neonrow",    "name": "Neon Row",    "tagline": "Clubs that never close.",                  "color": "#EF5B5B", "x": 262, "y": 150, "services": [], "priceMods": { "ecstasy": 1.18, "acid": 1.1, "ludes": 0.9 } },
+  { "id": "spires",     "name": "The Spires",  "tagline": "Glass towers. Deep pockets.",              "color": "#B9C6D2", "x": 276, "y": 330, "services": [], "priceMods": { "cocaine": 1.18, "heroin": 1.08, "weed": 1.12 } },
+  { "id": "canal",      "name": "Canal Market","tagline": "Floating stalls, sharp bargains.",         "color": "#5CC2B0", "x": 78,  "y": 128, "services": [], "priceMods": { "weed": 0.84, "shrooms": 0.82, "ecstasy": 0.9 } },
+  { "id": "rustline",   "name": "Rustline",    "tagline": "Dead factories. Busy labs.",               "color": "#E07B39", "x": 176, "y": 418, "services": [], "priceMods": { "speed": 0.78, "ludes": 0.8, "acid": 0.88 } }
+]
