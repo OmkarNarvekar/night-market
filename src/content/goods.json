@@ -1,0 +1,10 @@
+[
+  { "id": "ludes",   "name": "Ludes",   "min": 10,    "max": 60,    "volatility": 0.30, "availability": 0.80, "size": 1, "depth": 140 },
+  { "id": "speed",   "name": "Speed",   "min": 70,    "max": 250,   "volatility": 0.28, "availability": 0.78, "size": 1, "depth": 110 },
+  { "id": "weed",    "name": "Weed",    "min": 300,   "max": 900,   "volatility": 0.22, "availability": 0.85, "size": 1, "depth": 80 },
+  { "id": "shrooms", "name": "Shrooms", "min": 600,   "max": 1350,  "volatility": 0.25, "availability": 0.70, "size": 1, "depth": 60 },
+  { "id": "acid",    "name": "Acid",    "min": 1000,  "max": 4400,  "volatility": 0.30, "availability": 0.72, "size": 1, "depth": 45 },
+  { "id": "ecstasy", "name": "Ecstasy", "min": 1200,  "max": 3200,  "volatility": 0.26, "availability": 0.72, "size": 1, "depth": 45 },
+  { "id": "heroin",  "name": "Heroin",  "min": 5500,  "max": 13000, "volatility": 0.24, "availability": 0.66, "size": 1, "depth": 28 },
+  { "id": "cocaine", "name": "Cocaine", "min": 15000, "max": 29000, "volatility": 0.20, "availability": 0.62, "size": 1, "depth": 20 }
+]

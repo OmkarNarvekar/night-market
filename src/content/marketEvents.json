@@ -1,0 +1,10 @@
+[
+  { "id": "bust",      "kind": "spike", "goods": "*", "mult": [2.5, 4.0], "text": "Cops bust a {good} supplier in {district}. Prices go through the roof." },
+  { "id": "thirst",    "kind": "spike", "goods": "*", "mult": [2.0, 3.2], "text": "Buyers in {district} will pay anything for {good}." },
+  { "id": "festival",  "kind": "spike", "goods": ["ecstasy", "acid", "shrooms", "weed"], "mult": [2.4, 3.6], "text": "A festival crowd hits {district}. Everyone wants {good}." },
+  { "id": "dry",       "kind": "spike", "goods": ["cocaine", "heroin", "speed"], "mult": [2.6, 4.5], "text": "A rival crew got pinched. {district} is bone dry on {good}." },
+  { "id": "shipment",  "kind": "crash", "goods": "*", "mult": [0.22, 0.4], "text": "A shipment of {good} just landed in {district}. Prices collapse." },
+  { "id": "dump",      "kind": "crash", "goods": "*", "mult": [0.25, 0.45], "text": "Someone dumped a warehouse of {good} in {district}." },
+  { "id": "homegrown", "kind": "crash", "goods": ["weed", "shrooms"], "mult": [0.2, 0.35], "text": "Home-grown {good} is everywhere in {district}." },
+  { "id": "lab",       "kind": "crash", "goods": ["speed", "ludes", "acid", "ecstasy"], "mult": [0.22, 0.4], "text": "A new lab in {district} is pumping out cheap {good}." }
+]

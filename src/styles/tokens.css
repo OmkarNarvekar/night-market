@@ -1,0 +1,45 @@
+/* One source of truth for color, type, space and motion. Nothing hard-codes these. */
+:root {
+  --ink-0: #0a0f18;
+  --ink-1: #101826;
+  --ink-2: #172133;
+  --ink-3: #1f2b40;
+  --line: #27344c;
+  --line-soft: rgba(239, 232, 216, 0.07);
+  --paper: #efe8d8;
+  --paper-2: #c9c3b4;
+  --muted: #8790a2;
+  --gold: #f2c14e;
+  --up: #7fd49b;
+  --down: #f0716b;
+  --cool: #6fb6e8;
+  --accent: #e3b04b;
+
+  --font-display: 'DIN Condensed', 'Bahnschrift Condensed', 'Avenir Next Condensed', 'Arial Narrow', 'Roboto Condensed', sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif;
+  --font-num: 'DIN Alternate', 'Bahnschrift', 'SF Mono', ui-monospace, Menlo, Consolas, monospace;
+
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 22px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --ease-in: cubic-bezier(0.55, 0, 1, 0.45);
+  --t-fast: 140ms;
+  --t-med: 260ms;
+  --t-slow: 520ms;
+
+  --safe-t: env(safe-area-inset-top, 0px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-l: env(safe-area-inset-left, 0px);
+  --safe-r: env(safe-area-inset-right, 0px);
+}

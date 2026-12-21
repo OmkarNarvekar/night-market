@@ -1,0 +1,19 @@
+{
+  "name": "night-market",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Night Market: a 30-day hustle in Grimm City. A modern take on Drug Wars for mobile browsers.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "build:single": "tsc --noEmit && vite build --mode single",
+    "preview": "vite preview --host",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
